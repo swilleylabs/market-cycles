@@ -73,6 +73,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     res = run(args)
+    Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(report.build_html(res), encoding="utf-8")
     if args.csv and res.get("picks") is not None:
         res["picks"].to_csv(args.csv)

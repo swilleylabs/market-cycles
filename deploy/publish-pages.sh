@@ -8,6 +8,7 @@ PAGES="$ROOT/.pages"                 # git worktree checked out on gh-pages
 REMOTE="${PAGES_REMOTE:-origin}"
 
 echo "== build $(date)"
+mkdir -p site
 "$ROOT/.venv/bin/python" -m cycle_scanner --quiet --out site/index.html --csv site/screen.csv
 
 # Don't publish a broken report (e.g. Yahoo blocked us and the screen is empty).
