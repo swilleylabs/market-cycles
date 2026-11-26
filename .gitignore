@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+site/
+cycle_report.html
+screen.csv
+run.log
+.pages/
+.cache/
